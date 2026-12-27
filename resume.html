@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Mohammed Muzeeb</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+<aside>
+<div class="monogram" aria-hidden="true">MM</div>
+<p class="who">Mohammed Muzeeb</p>
+<p class="role">CSE, 5th Semester "B"</p>
+<nav>
+<a href="index.html">Home</a>
+<a href="resume.html" class="active" aria-current="page">Resume</a>
+<a href="biodata.html">Bio-data</a>
+</nav>
+<button id="theme" type="button">Dark mode</button>
+</aside>
+<main>
+<header class="head">
+<h1>Resume</h1>
+<address>USN 1HM24CR054<br><a
+href="mailto:muzzushaik2006@gmail.com">muzzushaik2006@gmail.com</a> | +91
+9663333244</address>
+<button type="button" class="btn print">Print / Save as PDF</button>
+</header>
+<div class="tabs" role="group" aria-label="Resume sections">
+<button type="button" data-tab="objective" aria-pressed="true">Objective</button>
+<button type="button" data-tab="education" aria-pressed="false">Education</button>
+<button type="button" data-tab="skills" aria-pressed="false">Skills</button>
+<button type="button" data-tab="projects" aria-pressed="false">Projects</button>
+</div>
+<section class="panel" id="objective">
+<h2>Career objective</h2>
+<p>To start my career as a software developer where I can apply my programming skills and
+keep learning.</p>
+</section>
+<section class="panel" id="education">
+<h2>Education</h2>
+<ol class="timeline">
+<li><time>2028</time><h3>B.E. in Computer Science</h3><p>Sri Siddhartha School of
+Engineering</p></li>
+<li><time>2024</time><h3>Class XII</h3><p>AKASH PU college | 82.66%</p></li>
+<li><time>2022</time><h3>Class X</h3><p>Ashwini school | 69.64%</p></li>
+</ol>
+</section>
+<section class="panel" id="skills">
+<h2>Technical skills</h2>
+<ul class="tags"><li>C</li><li>C++</li><li>Python</li><li>HTML</li></ul>
+</section>
+<section class="panel" id="projects">
+<h2>Projects</h2>
+<h3>Online Registration Form</h3>
+<p>A three-step form built with HTML, CSS, jQuery and PHP that validates input and shows a
+registration slip.</p>
+<h3>Portfolio Website</h3>
+<p>A responsive multi-page website with a resume and bio-data.</p>
+</section>
+<footer>&copy; <span id="year"></span> Mohammed Muzeeb</footer>
+</main>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
